@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SRILAXMAN S | MERN Stack Developer Portfolio</title>
+    <!-- Meta Description for SEO -->
+    <meta name="description" content="Portfolio of SRILAXMAN S, a skilled MERN Stack Developer eager to build responsive, dynamic, and scalable web applications. Explore projects and contact details.">
+    <!-- Google Fonts: Plus Jakarta Sans for modern typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for standard UI/social icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background glow elements for premium dark mode aesthetic -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+    <div class="bg-glow bg-glow-3"></div>
+
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#home" class="logo" id="logo-link">
+                <span class="logo-accent">&lt;</span>SL<span class="logo-accent">/&gt;</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-sm btn-outline contact-btn-header">Let's Talk</a>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Overlay -->
+    <div class="mobile-nav-overlay" id="mobile-overlay">
+        <nav class="mobile-nav-links">
+            <a href="#home" class="mobile-nav-link">Home</a>
+            <a href="#about" class="mobile-nav-link">About</a>
+            <a href="#skills" class="mobile-nav-link">Skills</a>
+            <a href="#projects" class="mobile-nav-link">Projects</a>
+            <a href="#contact" class="mobile-nav-link">Contact</a>
+        </nav>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="section hero-section" id="home">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-tag">Welcome to my Portfolio</span>
+                <h1 class="hero-title">
+                    Hi, I'm <span class="gradient-text">SRILAXMAN S</span>
+                </h1>
+                <h2 class="hero-subtitle">MERN Stack Developer</h2>
+                <p class="hero-desc">
+                    Specialized in building full-stack web applications with MongoDB, Express.js, React.js, and Node.js. Dedicated to developing responsive, user-centric, and high-performance digital solutions.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">
+                        View My Work <i class="fa-solid fa-arrow-right icon-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+                <div class="hero-socials">
+                    <a href="https://github.com/gitlax1204-tech" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/sri-laxman-s-579667374/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                    <a href="mailto:laxman272103@gmail.com" class="social-icon-btn" aria-label="Email">
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+                    <a href="tel:9003889704" class="social-icon-btn" aria-label="Phone">
+                        <i class="fa-solid fa-phone"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="visual-wrapper">
+                    <!-- Glassmorphism interactive dev mock card -->
+                    <div class="dev-card">
+                        <div class="dev-card-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                            <span class="card-title-text">laxman_code.js</span>
+                        </div>
+                        <div class="dev-card-body">
+                            <pre><code><span class="code-keyword">const</span> developer = {
+  name: <span class="code-string">'SRILAXMAN S'</span>,
+  role: <span class="code-string">'MERN Stack Developer'</span>,
+  skills: [
+    <span class="code-string">'React'</span>, <span class="code-string">'Node'</span>, 
+    <span class="code-string">'Express'</span>, <span class="code-string">'MongoDB'</span>
+  ],
+  passion: <span class="code-string">'Building scalable apps'</span>,
+  eagerToLearn: <span class="code-bool">true</span>
+};
+
+<span class="code-comment">// Let's build something awesome!</span>
+developer.createApp();</code></pre>
+                        </div>
+                    </div>
+                    <!-- Additional decorative rings -->
+                    <div class="decor-circle circle-1"></div>
+                    <div class="decor-circle circle-2"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section" id="about">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Who I Am</span>
+                <h2 class="section-title">About Me</h2>
+                <div class="section-underline"></div>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-info-card reveal-item">
+                    <h3>Profile Summary</h3>
+                    <p class="about-text">
+                        I am a passionate MERN Stack Developer with comprehensive knowledge of modern full-stack web technologies, including MongoDB, Express.js, React.js, and Node.js, alongside core web elements like HTML5, CSS3, and JavaScript (ES6+).
+                    </p>
+                    <p class="about-text">
+                        Equipped with a solid foundation in software development and artificial intelligence, I am highly eager to build responsive web applications and scale user-focused systems in a professional, growth-oriented environment.
+                    </p>
+                    <div class="personal-details-grid">
+                        <div class="detail-item">
+                            <span class="detail-label">Location:</span>
+                            <span class="detail-value">Pollachi, Tamil Nadu</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Email:</span>
+                            <span class="detail-value">laxman272103@gmail.com</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Phone:</span>
+                            <span class="detail-value">+91 9003889704</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Freelance:</span>
+                            <span class="detail-value text-accent">Available</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="education-card reveal-item">
+                    <h3>Education & Experience</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">2023 - 2026 (Expected)</div>
+                            <h4 class="timeline-title">B.Sc. in Computer Science (AI & ML)</h4>
+                            <p class="timeline-subtitle">NGM College, Pollachi</p>
+                            <p class="timeline-desc">Specialized in Artificial Intelligence and Machine Learning along with core Computer Science subjects.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">2025</div>
+                            <h4 class="timeline-title">MERN Stack Internship</h4>
+                            <p class="timeline-subtitle">AITECH ACADEMY</p>
+                            <p class="timeline-desc">Gained robust hands-on training and built full-stack solutions. Developed real-world projects such as responsive academy portals.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills-section" id="skills">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">What I Excel In</span>
+                <h2 class="section-title">My Tech Stack</h2>
+                <div class="section-underline"></div>
+            </div>
+
+            <div class="skills-grid">
+                <!-- Frontend Card -->
+                <div class="skills-category-card reveal-item">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+                    <h3>Frontend Development</h3>
+                    <p class="card-desc">Crafting responsive and interactive user interfaces with modern web technologies.</p>
+                    <div class="skill-tags">
+                        <span class="skill-tag-item"><i class="fa-brands fa-html5 skill-icon html-color"></i> HTML5</span>
+                        <span class="skill-tag-item"><i class="fa-brands fa-css3-alt skill-icon css-color"></i> CSS3</span>
+                        <span class="skill-tag-item"><i class="fa-brands fa-bootstrap skill-icon bootstrap-color"></i> Bootstrap</span>
+                        <span class="skill-tag-item"><i class="fa-brands fa-square-js skill-icon js-color"></i> JavaScript</span>
+                        <span class="skill-tag-item"><i class="fa-brands fa-react skill-icon react-color"></i> React.js</span>
+                    </div>
+                </div>
+
+                <!-- Backend & Database Card -->
+                <div class="skills-category-card reveal-item">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-server"></i>
+                    </div>
+                    <h3>Backend & Database</h3>
+                    <p class="card-desc">Building robust server architecture, RESTful API endpoints, and database models.</p>
+                    <div class="skill-tags">
+                        <span class="skill-tag-item"><i class="fa-brands fa-node-js skill-icon node-color"></i> Node.js</span>
+                        <span class="skill-tag-item"><i class="fa-solid fa-leaf skill-icon mongo-color"></i> MongoDB</span>
+                        <span class="skill-tag-item"><i class="fa-solid fa-gears skill-icon express-color"></i> Express.js</span>
+                    </div>
+                </div>
+
+                <!-- Tools & Version Control Card -->
+                <div class="skills-category-card reveal-item">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                    </div>
+                    <h3>Tools & Version Control</h3>
+                    <p class="card-desc">Utilizing modern developer platforms to streamline versioning, testing, and deployment.</p>
+                    <div class="skill-tags">
+                        <span class="skill-tag-item"><i class="fa-brands fa-git-alt skill-icon git-color"></i> Git</span>
+                        <span class="skill-tag-item"><i class="fa-brands fa-github skill-icon github-color"></i> GitHub</span>
+                        <span class="skill-tag-item"><i class="fa-solid fa-terminal skill-icon cli-color"></i> VS Code</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects-section" id="projects">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Featured Works</span>
+                <h2 class="section-title">My Projects</h2>
+                <div class="section-underline"></div>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card reveal-item">
+                    <div class="project-image-placeholder">
+                        <i class="fa-solid fa-graduation-cap project-placeholder-icon"></i>
+                        <div class="project-badge">Internship Project</div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Academy React Website</h3>
+                        <p class="project-desc">
+                            Designed and coded an intuitive Academy Platform during my internship at AITECH ACADEMY. Built with React.js, it features distinct sections for customized online courses, qualified instructors, user testimonials, and a responsive contact gateway.
+                        </p>
+                        <div class="project-tech-tags">
+                            <span>React.js</span>
+                            <span>CSS3</span>
+                            <span>Responsive Design</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://navaneeth-portfolio-6uvh.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn-link">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                            </a>
+                            <a href="https://github.com/gitlax1204-tech" target="_blank" rel="noopener noreferrer" class="btn-link">
+                                <i class="fa-brands fa-github"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2
+                <div class="project-card reveal-item">
+                    <div class="project-image-placeholder ecommerce-placeholder">
+                        <i class="fa-solid fa-cart-shopping project-placeholder-icon"></i>
+                        <div class="project-badge">E-Commerce</div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Ultra Store</h3>
+                        <p class="project-desc">
+                            A dynamic, responsive digital retail platform developed using modern JavaScript frameworks. Features interactive inventory catalogues, item categorization, cart additions, and a sleek modern checkout flow.
+                        </p>
+                        <div class="project-tech-tags">
+                            <span>React.js</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                            <span>Express</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/gitlax1204-tech" target="_blank" rel="noopener noreferrer" class="btn-link">
+                                <i class="fa-brands fa-github"></i> Source Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                Project 3 -->
+                <!-- <div class="project-card reveal-item">
+                    <div class="project-image-placeholder dessert-placeholder">
+                        <i class="fa-solid fa-cookie-bite project-placeholder-icon"></i>
+                        <div class="project-badge">Web Application</div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Sweet</h3>
+                        <p class="project-desc">
+                            A highly premium dessert and confectionery online ordering application. Built to deliver a delightful user experience with modern transitions, clean grid views of treats, and responsive checkout.
+                        </p>
+                        <div class="project-tech-tags">
+                            <span>JavaScript</span>
+                            <span>HTML5</span>
+                            <span>CSS Grid</span>
+                            <span>Bootstrap</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/gitlax1204-tech" target="_blank" rel="noopener noreferrer" class="btn-link">
+                                <i class="fa-brands fa-github"></i> Source Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div> -->
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+        <div class="container contact-container-new">
+            <div class="section-header text-center reveal-item">
+                <h2 class="contact-title-new">Get in Touch</h2>
+                <div class="contact-underline-new"></div>
+            </div>
+
+            <div class="contact-content-new text-center reveal-item">
+                <p class="contact-desc-new">
+                    I'm always interested in hearing about new projects and opportunities. Whether you have a question or just want to say hello, feel free to reach out!
+                </p>
+                <div class="contact-buttons-new">
+                    <a href="mailto:laxman272103@gmail.com" class="btn-new-contact">
+                        <i class="fa-solid fa-envelope"></i> Email Me
+                    </a>
+                    <a href="https://www.linkedin.com/in/sri-laxman-s-579667374/" target="_blank" rel="noopener noreferrer" class="btn-new-contact">
+                        <i class="fa-brands fa-linkedin-in"></i> LinkedIn
+                    </a>
+                    <a href="https://github.com/gitlax1204-tech" target="_blank" rel="noopener noreferrer" class="btn-new-contact">
+                        <i class="fa-brands fa-github"></i> GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p class="copyright">
+                &copy; 2026 SRILAXMAN S. All Rights Reserved.
+            </p>
+            <p class="design-credit">
+                Designed with <i class="fa-solid fa-heart heart-pulse"></i> for high performance.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Main JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>
